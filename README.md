@@ -2,10 +2,6 @@
 
 An interactive Power BI dashboard that analyzes a year of sweets sales across 61 stores and 26 products. It shows what sells, where it sells, when it sells and how much comes back as returns.
 
-![Main dashboard](images/01-main-dashboard.png)
-
-> I built this while following a YouTube tutorial: _add the video link here_. The analysis and findings below come from my own look at the data.
-
 ## Overview
 
 The dashboard has three pages: a main page with the big numbers, a sales page that ranks stores, and a returns page that shows where returns come from. Beyond building the pages, I went through the data to answer a few practical questions: when do sales peak, which products and stores carry the business, how do discounts line up with sales, and where do returns concentrate.
